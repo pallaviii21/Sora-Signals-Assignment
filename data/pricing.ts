@@ -1,0 +1,118 @@
+import type { PricingComparisonRow, PricingTier } from "@/types/market";
+
+export const PRICING_TIERS: PricingTier[] = [
+  {
+    id: "explorer",
+    name: "Explorer",
+    priceMonthly: 0,
+    priceLabel: "$0",
+    tagline: "Evaluate core arbitrage spreads and test the workflow at zero cost.",
+    ctaLabel: "Start Free",
+    ctaHref: "https://sorasignals.com/signup",
+    features: [
+      "Top three opportunities visible",
+      "Top-of-book scanning",
+      "Two active alerts",
+      "Telegram alerts",
+      "One watchlist",
+    ],
+  },
+  {
+    id: "starter",
+    name: "Starter",
+    priceMonthly: 29,
+    priceLabel: "$29",
+    tagline: "Depth-aware scanning, full search, and multi-channel alerts for active traders.",
+    highlighted: true,
+    ctaLabel: "Choose Starter",
+    ctaHref: "https://sorasignals.com/pricing",
+    features: [
+      "Full order book scanning",
+      "Unlimited search",
+      "Email and Telegram alerts",
+      "Five watchlists",
+      "12-second refresh",
+    ],
+  },
+  {
+    id: "pro",
+    name: "Pro",
+    priceMonthly: 79,
+    priceLabel: "$79",
+    tagline: "Low-latency webhooks, pair trading engine, and historical spread analytics.",
+    ctaLabel: "Choose Pro",
+    ctaHref: "https://sorasignals.com/pricing",
+    features: [
+      "Sub-second webhook API",
+      "Pair trading engine",
+      "Historical spread charts",
+      "Unlimited alerts",
+    ],
+  },
+];
+
+export const PRICING_COMPARISON_ROWS: PricingComparisonRow[] = [
+  {
+    category: "Market Scanner",
+    feature: "Visible opportunities",
+    explorer: "Top 3 opportunities",
+    starter: "Unlimited",
+    pro: "Unlimited",
+  },
+  {
+    category: "Market Scanner",
+    feature: "Order book depth scanning",
+    explorer: "Top-of-book only",
+    starter: "Full order book",
+    pro: "Full order book",
+  },
+  {
+    category: "Market Scanner",
+    feature: "Scanner refresh cadence",
+    explorer: "See plan details",
+    starter: "12-second refresh",
+    pro: "Sub-second webhook API",
+  },
+  {
+    category: "Market Scanner",
+    feature: "Unlimited search & filtering",
+    explorer: "See plan details",
+    starter: "Included",
+    pro: "Included",
+  },
+  {
+    category: "Analytics",
+    feature: "Pair trading engine",
+    explorer: "See plan details",
+    starter: "See plan details",
+    pro: "Included",
+  },
+  {
+    category: "Analytics",
+    feature: "Historical spread charts",
+    explorer: "See plan details",
+    starter: "See plan details",
+    pro: "Included",
+  },
+  {
+    category: "Alerts & Watchlists",
+    feature: "Active alerts",
+    explorer: "2 active alerts",
+    starter: "See plan details",
+    pro: "Unlimited alerts",
+  },
+  {
+    category: "Alerts & Watchlists",
+    feature: "Alert channels",
+    explorer: "Telegram alerts",
+    starter: "Email & Telegram alerts",
+    pro: "Sub-second webhook API + alerts",
+  },
+  {
+    category: "Alerts & Watchlists",
+    feature: "Watchlists",
+    explorer: "1 watchlist",
+    starter: "5 watchlists",
+    pro: "See plan details",
+  },
+];

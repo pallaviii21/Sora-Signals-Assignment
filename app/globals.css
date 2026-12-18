@@ -1,0 +1,231 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  --font-display: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-ibm-plex-mono), ui-monospace, SFMono-Regular, monospace;
+
+  --color-bg-primary: var(--bg-primary);
+  --color-bg-secondary: var(--bg-secondary);
+  --color-bg-surface: var(--bg-surface);
+  --color-bg-elevated: var(--bg-elevated);
+
+  --color-brand-primary: var(--primary);
+  --color-brand-secondary: var(--secondary-accent);
+  --color-brand-copper: var(--copper);
+  --color-brand-champagne: var(--champagne);
+  --color-brand-accent: var(--brand-accent);
+  --color-brand-accent-soft: var(--brand-accent-soft);
+  --color-accent-text: var(--accent-text);
+
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-muted: var(--text-muted);
+  --color-border-subtle: var(--border-subtle);
+  --color-border-strong: var(--border-strong);
+
+  --color-btn-primary-bg: var(--btn-primary-bg);
+  --color-btn-primary-text: var(--btn-primary-text);
+  --color-btn-primary-hover: var(--btn-primary-hover);
+
+  --color-positive: var(--status-positive);
+  --color-negative: var(--status-negative);
+  --color-warning: var(--status-warning);
+  --color-info: var(--status-info);
+  --color-chart-grid: var(--chart-grid);
+}
+
+:root {
+  --background: #F8FAFC;
+  --background-secondary: #F1F5F9;
+  --surface: #FFFFFF;
+  --surface-elevated: #F8FAFC;
+
+  --primary: #0F766E;
+  --primary-hover: #115E59;
+  --primary-foreground: #FFFFFF;
+
+  --brand-accent: #0F766E;
+  --brand-accent-soft: #F0FDFA;
+
+  --champagne: #FDE4D0;
+  --secondary-accent: #DCAE99;
+  --copper: #B57F69;
+
+  --text-primary: #0F172A;
+  --text-secondary: #475569;
+  --text-muted: #64748B;
+
+  --border: #E2E8F0;
+  --border-strong: #CBD5E1;
+
+  --positive: #047857;
+  --positive-background: #ECFDF5;
+
+  --negative: #DC2626;
+  --negative-background: #FEF2F2;
+
+  --warning: #B45309;
+  --warning-background: #FFFBEB;
+
+  --information: #2563EB;
+  --information-background: #EFF6FF;
+
+  --chart-grid: #E2E8F0;
+  --chart-primary: #0F766E;
+  --chart-secondary: #B57F69;
+
+  /* Semantic aliases */
+  --bg-primary: var(--background);
+  --bg-secondary: var(--background-secondary);
+  --bg-surface: var(--surface);
+  --bg-elevated: var(--surface-elevated);
+
+  --accent-text: var(--brand-accent);
+  --border-subtle: var(--border);
+
+  --btn-primary-bg: var(--primary);
+  --btn-primary-text: var(--primary-foreground);
+  --btn-primary-hover: var(--primary-hover);
+
+  --status-positive: var(--positive);
+  --status-negative: var(--negative);
+  --status-warning: var(--warning);
+  --status-info: var(--information);
+
+  --surface-tint-positive: var(--positive-background);
+  --surface-tint-negative: var(--negative-background);
+  --surface-tint-warning: var(--warning-background);
+  --surface-tint-accent: var(--brand-accent-soft);
+  --chart-series-primary: var(--chart-primary);
+  --chart-series-secondary: var(--chart-secondary);
+  --focus-ring: var(--brand-accent);
+}
+
+.dark {
+  --background: #111418;
+  --background-secondary: #171B21;
+  --surface: #1C2128;
+  --surface-elevated: #222831;
+
+  --primary: #2DD4BF;
+  --primary-hover: #5EEAD4;
+  --primary-foreground: #111418;
+
+  --brand-accent: #2DD4BF;
+  --brand-accent-soft: #142D2C;
+
+  --champagne: #FDE4D0;
+  --secondary-accent: #DCAE99;
+  --copper: #B57F69;
+
+  --text-primary: #F1F5F9;
+  --text-secondary: #A1AAB8;
+  --text-muted: #8B95A5;
+
+  --border: #2D3540;
+  --border-strong: #414B58;
+
+  --positive: #4ADE80;
+  --positive-background: #142C20;
+
+  --negative: #F87171;
+  --negative-background: #321D22;
+
+  --warning: #FBBF24;
+  --warning-background: #302719;
+
+  --information: #60A5FA;
+  --information-background: #17283D;
+
+  --chart-grid: #2D3540;
+  --chart-primary: #2DD4BF;
+  --chart-secondary: #DCAE99;
+
+  /* Semantic aliases */
+  --bg-primary: var(--background);
+  --bg-secondary: var(--background-secondary);
+  --bg-surface: var(--surface);
+  --bg-elevated: var(--surface-elevated);
+
+  --accent-text: var(--brand-accent);
+  --border-subtle: var(--border);
+
+  --btn-primary-bg: var(--primary);
+  --btn-primary-text: var(--primary-foreground);
+  --btn-primary-hover: var(--primary-hover);
+
+  --status-positive: var(--positive);
+  --status-negative: var(--negative);
+  --status-warning: var(--warning);
+  --status-info: var(--information);
+
+  --surface-tint-positive: var(--positive-background);
+  --surface-tint-negative: var(--negative-background);
+  --surface-tint-warning: var(--warning-background);
+  --surface-tint-accent: var(--brand-accent-soft);
+  --chart-series-primary: var(--chart-primary);
+  --chart-series-secondary: var(--chart-secondary);
+  --focus-ring: var(--brand-accent);
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
+}
+
+html:not(.dark) {
+  color-scheme: light;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Fluid quantitative display scales (36–44px mobile, 44–52px tablet, 56–68px desktop) */
+.hero-heading {
+  font-family: var(--font-display);
+  font-size: clamp(2.25rem, 1.5rem + 2.5vw, 4.125rem);
+  line-height: 1.07;
+  letter-spacing: -0.028em;
+}
+
+.section-heading {
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 1.35rem + 1.6vw, 2.75rem);
+  line-height: 1.1;
+  letter-spacing: -0.024em;
+}
+
+/* Accessible focus indicator */
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+/* Tabular figures for financial numbers */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Respect reduced motion globally */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
